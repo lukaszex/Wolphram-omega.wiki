@@ -1,0 +1,4 @@
+# Narzędzie matematyczne Omega
+## Specyfikacja programu
+Z założenia Omega ma być programem do obsługi działań matematycznych. Grupą docelową, dla których będzie przeznaczony to: studenci uczelni wyższych i szkół średnich, gimnazjalnych oraz użytkownicy prywatni. Projekt z założenia ma być otwarty na otwartej, darmowej licencji open. 
+Pomysł na projekt narodził się podczas zajęć z przedmiotu Informatyczne Narzędzia pracy grupowej w kwietniu 2017 roku. Jako twórcy nie chcemy stanowić rynkowej konkurencji dla największych potentatów rynkowych, a stanowić lekką i przyjemną w użytkowaniu alternatywę.
