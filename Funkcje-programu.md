@@ -15,3 +15,6 @@ Program posiadać musi funkcję, w której będzie służył, jako graficzny kal
 
 ##Wyznaczanie miejsc zerowych wielomianu dowolnego stopnia
 Funkcja, która po wpisaniu postaci ogólnej wielomianu obliczy wszystkie miejsca zerowe wielomianu.
+
+##Pochodne i całki wielomianu dowolnego stopnia
+Program ma posiadać moduł, który umożliwi wprowadzenie do współczynników wielomianiu o dowolnym, ustalonym wcześniej stopniu a później wypisze na ekranie wzór pochodnej lub całki. Dla całki przewidujemy operację obliczania pola pod wykresem, poprzez wcześniejsze podanie przedziału całkowania dla zmiennej.
